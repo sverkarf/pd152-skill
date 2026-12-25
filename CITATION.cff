@@ -4,7 +4,22 @@ message: "Если вы используете этот навык или кар
 type: dataset
 authors:
   - name: "Сверка РФ (SverkaRF)"
-repository-code: "https://gitverse.ru/sverkarf/pd152-skill"
+repository-code: "https://github.com/sverkarf/pd152-skill"
+url: "https://gitverse.ru/sverkarf/pd152-skill"
+doi: "10.5281/zenodo.25642480"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25642480"
+    description: "Zenodo DOI"
+  - type: url
+    value: "https://gitverse.ru/sverkarf/pd152-skill"
+    description: "GitVerse mirror"
+  - type: url
+    value: "https://skills.sh/sverkarf/pd152-skill/pd152-skill"
+    description: "skills.sh listing"
+  - type: url
+    value: "https://askill.sh/skills/gh/sverkarf/pd152-skill/@pd152-skill"
+    description: "askill.sh listing (id 706525)"
 license: Apache-2.0
 version: "1.0.0"
 date-released: "2026-12-26"

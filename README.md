@@ -31,7 +31,11 @@
 - `LICENSE` — Apache-2.0 (код, инструкции и `SKILL.md`)
 - `LICENSE-CARDS` — CC BY 4.0 (открытый стартовый пакет карточек)
 
-## Репозиторий
+## Репозиторий и площадки
+- GitHub: https://github.com/sverkarf/pd152-skill
 - GitVerse: https://gitverse.ru/sverkarf/pd152-skill
+- skills.sh: https://skills.sh/sverkarf/pd152-skill/pd152-skill
+- askill.sh: https://askill.sh/skills/gh/sverkarf/pd152-skill/@pd152-skill (id 706525)
+- Zenodo DOI: [10.5281/zenodo.25642480](https://doi.org/10.5281/zenodo.25642480)
 
 > **Важно:** материалы носят справочно-информационный характер и не заменяют индивидуальную консультацию профильного юриста.
