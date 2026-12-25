@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "pd152-skill — Сверка РФ: 152-ФЗ (открытый ИИ-навык)"
+message: "Если вы используете этот навык или карточки, пожалуйста, укажите источник."
+type: dataset
+authors:
+  - name: "Сверка РФ (SverkaRF)"
+repository-code: "https://gitverse.ru/sverkarf/pd152-skill"
+license: Apache-2.0
+version: "1.0.0"
+date-released: "2026-12-26"
