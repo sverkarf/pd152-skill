@@ -21,5 +21,5 @@ identifiers:
     value: "https://askill.sh/skills/gh/sverkarf/pd152-skill/@pd152-skill"
     description: "askill.sh listing (id 706525)"
 license: Apache-2.0
-version: "1.0.0"
-date-released: "2026-12-26"
+version: "1.0.1"
+date-released: "2027-01-01"
